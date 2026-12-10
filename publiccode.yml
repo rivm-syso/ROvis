@@ -14,7 +14,7 @@ logo: "man/figures/logo.png"
 
 softwareType: library
 platforms:
-  - web
+  - R
 
 categories:
   - it-development
@@ -30,17 +30,18 @@ description:
     longDescription: >
       ROvis is a family of R packages that make it easy for Rijksoverheid
       (Dutch national government) organisations to build data visualisations
-      and reports that follow the Rijkshuisstijl and meet government
-      accessibility requirements (WCAG). The ROvis package itself is the
-      umbrella entry point: installing it installs every package in the
-      family, including themed support for 'ggplot2', 'plotly', 'echarts4r'
-      and 'gt'/'DT' tables, as well as 'shiny' building blocks for
-      interactive applications. This lets teams spend their time on data
-      and storytelling instead of re-implementing Rijksoverheid theming
-      and accessibility from scratch in every project.
+      and reports that follow the Rijkshuisstijl and are designed to help
+      meet government accessibility guidelines (WCAG). Actual compliance
+      still depends on how each chart or table is configured and used. The
+      ROvis package itself is the umbrella entry point: installing it
+      installs every package in the family, including themed support for
+      'ggplot2', 'plotly', 'echarts4r' and 'gt'/'DT' tables, as well as
+      'shiny' building blocks for interactive applications. This lets teams
+      spend their time on data and storytelling instead of re-implementing
+      Rijksoverheid theming and accessibility from scratch in every project.
     features:
       - Rijkshuisstijl colour palettes and fonts
-      - Accessible, WCAG-compliant chart and table styling
+      - Chart and table styling designed to help meet WCAG guidelines
       - ggplot2 theming and chart helpers
       - Interactive plotly visualisations with keyboard navigation
       - echarts4r visualisations with accessibility support
