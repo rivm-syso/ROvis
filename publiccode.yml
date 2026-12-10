@@ -1,0 +1,73 @@
+# This repository adheres to the publiccode.yml standard by including this
+# metadata file that makes public software easily discoverable.
+# More info at https://github.com/publiccodeyml/publiccode.yml
+
+publiccodeYmlVersion: "0.5"
+
+name: ROvis
+applicationSuite: ROvis
+url: "https://github.com/rivm-syso/ROvis"
+landingURL: "https://rivm-syso.github.io/ROvis/"
+softwareVersion: "0.1.0"
+
+logo: "man/figures/logo.png"
+
+softwareType: library
+platforms:
+  - R
+
+categories:
+  - it-development
+  - data-visualization
+
+developmentStatus: stable
+
+description:
+  en:
+    shortDescription: >-
+      Umbrella R package family for building Rijksoverheid-styled, accessible
+      data visualisations and reports.
+    longDescription: >
+      ROvis is a family of R packages that make it easy for Rijksoverheid
+      (Dutch national government) organisations to build data visualisations
+      and reports that follow the Rijkshuisstijl and are designed to help
+      meet government accessibility guidelines (WCAG). Actual compliance
+      still depends on how each chart or table is configured and used. The
+      ROvis package itself is the umbrella entry point: installing it
+      installs every package in the family, including themed support for
+      'ggplot2', 'plotly', 'echarts4r' and 'gt'/'DT' tables, as well as
+      'shiny' building blocks for interactive applications. This lets teams
+      spend their time on data and storytelling instead of re-implementing
+      Rijksoverheid theming and accessibility from scratch in every project.
+    features:
+      - Rijkshuisstijl colour palettes and fonts
+      - Chart and table styling designed to help meet WCAG guidelines
+      - ggplot2 theming and chart helpers
+      - Interactive plotly visualisations with keyboard navigation
+      - echarts4r visualisations with accessibility support
+      - Accessible gt/DT data tables
+      - Shiny UI building blocks for interactive dashboards
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Rijksinstituut voor Volksgezondheid en Milieu (RIVM)
+
+organisation:
+  name: Rijksinstituut voor Volksgezondheid en Milieu (RIVM)
+  uri: "https://www.rivm.nl"
+
+intendedAudience:
+  countries:
+    - NL
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
+
+maintenance:
+  type: internal
+  contacts:
+    - name: ROvis team
+      email: spin@rivm.nl
+      affiliation: Rijksinstituut voor Volksgezondheid en Milieu (RIVM)
